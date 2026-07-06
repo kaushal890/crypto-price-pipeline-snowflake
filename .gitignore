@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Snowflake / secrets — never commit credentials
+.env
+*.env
+snowflake_creds*
+config.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Keep the sample data (it's part of the demo), but ignore any live pulls
+data/live_*.json
